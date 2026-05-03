@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "S_mst_3",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{ "type": "Feature", "properties": { "id": 0, "area": 44229724 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 39.844514, 57.601587 ], [ 39.830268, 57.611773 ], [ 39.827591, 57.696532 ], [ 39.899863, 57.677254 ], [ 39.920673, 57.641226 ], [ 39.905901, 57.611574 ], [ 39.893016, 57.603892 ], [ 39.844514, 57.601587 ] ] ] } }
+]
+}

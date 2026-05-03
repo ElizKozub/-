@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "S_mst_base",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 0, "area": 29382468 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 39.856999, 57.610891 ], [ 39.827591, 57.696532 ], [ 39.899863, 57.677254 ], [ 39.905901, 57.611574 ], [ 39.856999, 57.610891 ] ] ] } }
+]
+}
